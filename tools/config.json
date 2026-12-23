@@ -1,0 +1,33 @@
+{
+ "n": 3911,
+ "name": "Emergency Scenarios",
+ "function": "local scenario simulator for emergency fund with side-by-side comparison and charts",
+ "palette": "#facc15",
+ "layout": "orbit",
+ "port": 39110,
+ "defaults": [
+  4500.0,
+  750.0,
+  7.0,
+  2
+ ],
+ "result": [
+  24434.9,
+  22500.0,
+  1934.9,
+  24.0
+ ],
+ "inputs": [
+  "Starting amount",
+  "Monthly contribution",
+  "Assumed annual rate (%)",
+  "Years in the scenario"
+ ],
+ "outputs": [
+  "Final amount in the scenario",
+  "Total contributed by you",
+  "Growth from the assumed rate",
+  "Months simulated"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"68\" r=\"38\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"8\"/><path d=\"M60 68 V44 M60 68 L78 78\" stroke=\"#facc15\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M46 14 H74 M60 14 V30\" stroke=\"#facc15\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
